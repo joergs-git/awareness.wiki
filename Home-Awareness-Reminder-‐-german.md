@@ -1,4 +1,4 @@
-# Awareness Reminder
+# Atempause (formerly awareness reminder)
 
 ### Zufällige Atempausen. Bewusst leben.
 
