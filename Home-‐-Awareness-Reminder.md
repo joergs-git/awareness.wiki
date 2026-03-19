@@ -340,7 +340,7 @@ Fully multilingual (EN/DE), with cropped sepia-toned screenshots and numbered st
 | Startclick confirmation | "Ready to breathe?" prompt | On |
 | Smart Skip | Skip during camera/mic use | On |
 | Skip during calls (iOS) | Skip during phone/video calls | On |
-| Apple Health (iOS/watchOS) | Log mindful minutes | Off |
+| Apple Health (iOS/watchOS) | Log mindful minutes | On |
 | Vibration (iOS) | Haptic feedback | On |
 | End flash (iOS/watchOS) | White blink at pause end | On |
 

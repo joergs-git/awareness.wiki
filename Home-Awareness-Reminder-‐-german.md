@@ -221,7 +221,7 @@ Nach dem 3. abgeschlossenen Atemzug erscheint eine Optimierungsanleitung mit 7 B
 | Startklick-Bestätigung | „Bereit zum Atmen?" | An |
 | Smart Skip | Während Kamera-/Mikrofon-Nutzung überspringen | An |
 | Anrufe überspringen (iOS) | Während Telefon-/Videoanrufen | An |
-| Apple Health (iOS/watchOS) | Achtsame Minuten | Aus |
+| Apple Health (iOS/watchOS) | Achtsame Minuten | An |
 
 ---
 
