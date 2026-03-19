@@ -1,6 +1,6 @@
-# Atempause (formerly awareness reminder)
+# Atempause (ehemals Awareness Reminder)
 
-### Zufällige Atempausen. Bewusst leben.
+### Zufällige Atempausen. Bewusst leben. Wiederentdeckung Deiner Langsamkeit.
 
 ---
 
@@ -8,357 +8,334 @@
 > — Satipatthana Sutta
 
 > *„Das Ziel dieser App ist, sie eines Tages nicht mehr zu brauchen."*
-> — Awareness Reminder
+> — Atempause
 
 ---
 
-## Was ist Awareness Reminder?
+## Was ist Atempause?
 
-Awareness Reminder ist ein Achtsamkeitswerkzeug, das dich in **zufälligen Momenten** daran erinnert, kurz innezuhalten — eine Atempause zu nehmen. Kein Meditationskurs, kein geführtes Programm, kein Streak-Zähler. Nur ein kurzer Moment der Stille, der kommt, wenn du ihn nicht erwartest.
+Atempause ist ein Achtsamkeitswerkzeug, das dich in **zufälligen Momenten** daran erinnert, kurz innezuhalten — eine bewusste Atempause zu nehmen. Kein Meditationskurs, kein geführtes Programm, kein Streak-Zähler. Nur ein kurzer Moment der Stille, der kommt, wenn du ihn nicht erwartest.
 
 Dein Bildschirm wird langsam dunkel. Ein Gong erklingt. Für wenige Sekunden: Stille. Dann kehrt alles zurück. Das ist eine Atempause. Das genügt — ein bewusster Atemzug, ein Moment der Klarheit.
 
-**Kostenlos. Kein Abo. Keine In-App-Käufe. Keine Werbung. Keine Datensammlung.** Open Source unter MIT-Lizenz.
+**Kostenlos. Kein Abo. Keine In-App-Käufe. Keine Werbung. Keine Datensammlung.**
+Open Source unter der MIT-Lizenz.
 
-Verfügbar für **Mac**, **iPhone**, **iPad** und **Apple Watch**. Eine **Windows**-Version ist in Entwicklung.
+Verfügbar für **Mac**, **Windows**, **iPhone**, **iPad** und **Apple Watch**.
 
 ---
 
-## Warum diese App existiert
+## Warum diese App existiert — und warum gerade jetzt
 
-### Das Problem
+### Die Krise, über die niemand spricht
 
-Wir verbringen Stunden am Bildschirm, ohne es zu merken. Stunden, in denen wir nicht bewusst atmen, nicht bewusst sitzen, nicht bewusst sind. Die Forschung nennt diesen Zustand „kognitive Absorption" — einen Tunnelmodus, in dem das Bewusstsein für den eigenen Körper und die Umgebung stark eingeschränkt ist.
+Wir stecken mitten in einer beispiellosen psychischen Gesundheitskrise am Arbeitsplatz:
 
-Die Zahlen sind deutlich: 30–40 % der Bildschirmarbeiter leiden regelmäßig an Augenbeschwerden und Kopfschmerzen, bis zu 80 % berichten von Rücken- und Nackenschmerzen ([Personalwirtschaft](https://www.personalwirtschaft.de/news/verguetung/bgm-bildschirmpausen-sind-pflicht-149265/)). In Deutschland ist die Unterbrechung von Bildschirmarbeit sogar gesetzlich vorgeschrieben (Bildschirmarbeitsverordnung § 5) — doch in der Praxis fehlt schlicht das Signal, das zum Innehalten auffordert.
+- **76 % der US-Arbeitnehmer** haben mindestens ein Symptom einer psychischen Erkrankung ([Mind Share Partners, 2025](https://www.mindsharepartners.org/2025-mental-health-at-work-report))
+- **Nur 21 % der Arbeitnehmer weltweit** sind engagiert — ein Rückgang zum ersten Mal seit COVID, der **438 Milliarden Dollar** an verlorener Produktivität kostet ([Gallup, 2025](https://www.gallup.com/workplace/697904/state-of-the-global-workplace-global-data.aspx))
+- **Über 1 Milliarde Menschen** weltweit leben mit psychischen Erkrankungen; die Versorgung muss „dringend ausgebaut" werden ([WHO, September 2025](https://www.who.int/news/item/02-09-2025-over-a-billion-people-living-with-mental-health-conditions-services-require-urgent-scale-up))
+- **52 % der Arbeitnehmer** berichteten 2024 von Burnout; manche Umfragen zeigen **82 % Burnout-Risiko** in 2025
+- **40 % der Arbeitnehmer** erleben täglich erheblichen Stress ([Gallup, 2025](https://www.gallup.com/workplace/697904/state-of-the-global-workplace-global-data.aspx))
+
+### KI macht es schlimmer, nicht besser
+
+Das Versprechen der KI war weniger Arbeit. Die Realität ist mehr.
+
+- **„AI Doesn't Reduce Work — It Intensifies It"** — eine Studie der UC Berkeley begleitete 200 Beschäftigte über 8 Monate. KI-Nutzer arbeiteten länger, schneller und an mehr Aufgaben gleichzeitig. **83 % sagten, KI habe ihre Arbeitslast erhöht.** ([Harvard Business Review, Februar 2026](https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it))
+- **„AI Brain Fry"** — eine BCG-Umfrage unter 1.488 Beschäftigten prägte diesen Begriff für die akute kognitive Überlastung: mentaler Nebel, langsamere Entscheidungen, Kopfschmerzen und deutlich höhere Fehlerquoten ([Harvard Business Review, März 2026](https://hbr.org/2026/03/when-using-ai-leads-to-brain-fry))
+- **Kognitive Belastung hat Arbeitsvolumen** als primären Burnout-Prädiktor erstmals überholt ([Deloitte, 2025](https://www.itpro.com/business/business-strategy/ai-isnt-making-work-easier-its-intensifying-it))
+- Die durchschnittliche **Fokus-Sitzung sank auf 13 Minuten** — ein Dreijahrestief ([ActivTrak, 2026](https://www.activtrak.com/resources/state-of-the-workplace/))
+- Beschäftigte werden **alle 2 Minuten** während der Kernarbeitszeit unterbrochen — etwa 275 Mal pro Tag
+
+### Die Bildschirmfalle
+
+Wissensarbeiter verbringen **7+ Stunden täglich** vor Bildschirmen. Während COVID stieg dieser Wert auf über 13 Stunden. Microsoft dokumentierte das Phänomen des **„endlosen Arbeitstags"**.
+
+30–40 % der Bildschirmarbeiter leiden regelmäßig an Augenbeschwerden und Kopfschmerzen. Bis zu 80 % berichten von Nacken- oder Rückenschmerzen ([Personalwirtschaft](https://www.personalwirtschaft.de/news/verguetung/bgm-bildschirmpausen-sind-pflicht-149265/)). In Deutschland ist die Unterbrechung von Bildschirmarbeit gesetzlich vorgeschrieben (Bildschirmarbeitsverordnung §5).
+
+Doch was fehlt, ist keine Regel. Es fehlt ein Signal.
 
 ### Warum nicht einfach einen Timer stellen?
 
-Die meisten Achtsamkeits-Apps und Pausen-Tools arbeiten mit **festen Timern** — alle 25 Minuten (Pomodoro), alle 30 Minuten, immer zur gleichen Zeit. Das Problem: Es funktioniert nicht. Zumindest nicht lange.
+Die meisten Achtsamkeits-Apps arbeiten mit **festen Timern** — alle 25 Minuten (Pomodoro), alle 30 Minuten. Das Problem: Es funktioniert nicht lange.
 
-Unser Gehirn ist ein Meister der Gewöhnung. In der Psychologie heißt dieses Phänomen **Habituation** — die abnehmende Reaktion auf einen wiederholt dargebotenen, gleichförmigen Reiz. Feste Timer-Intervalle unterliegen diesem Effekt besonders stark: Das Gehirn lernt den Rhythmus, die Erinnerung verliert ihre Wirksamkeit, und wir beginnen, das Signal zu ignorieren oder wegzuklicken ([Psychology Today](https://www.psychologytoday.com/us/blog/consciousness-and-the-brain/202509/turning-off-a-thought-habituation-of-high-level-cognitions)).
+Das Gehirn passt sich an. In der Psychologie heißt das **Habituation** — die abnehmende Reaktion auf einen gleichförmigen Reiz. Feste Timer-Intervalle unterliegen diesem Effekt besonders stark ([Psychology Today](https://www.psychologytoday.com/us/blog/consciousness-and-the-brain/202509/turning-off-a-thought-habituation-of-high-level-cognitions)).
 
 ### Die Lösung: Zufällige Intervalle
 
-Awareness Reminder arbeitet mit **zufälligen Intervallen innerhalb einstellbarer Grenzen**. Du bestimmst nur den Rahmen — zum Beispiel zwischen 15 und 45 Minuten — und die App wählt den Moment. Kein fester Takt. Kein vorhersehbares Muster. Die nächste Atempause kommt, wenn du sie nicht erwartest.
+Atempause arbeitet mit **zufälligen Intervallen innerhalb einstellbarer Grenzen**. Du bestimmst den Rahmen — zum Beispiel 15 bis 45 Minuten — und die App wählt den Moment.
 
-Dieses Prinzip ist keine willkürliche Designwahl. Es basiert auf einem der robustesten Befunde der Verhaltenspsychologie.
+Kein fester Takt. Kein vorhersehbares Muster.
+Die nächste Atempause kommt, wenn du sie nicht erwartest.
 
 ---
 
 ## Die Wissenschaft dahinter
 
-### Variable-Interval-Verstärkung
+### Variable-Intervall-Verstärkung
 
-Die Verhaltenspsychologie unterscheidet vier grundlegende Verstärkungspläne. Unter diesen erzeugen **Variable-Interval-Schedules (VI)** die konsistenteste und löschungsresistenteste Verhaltensreaktion — das heißt, das Verhalten bleibt am stabilsten bestehen, auch ohne ständige Belohnung ([Simply Psychology](https://www.simplypsychology.org/schedules-of-reinforcement.html)).
+**Variable-Intervall-Pläne (VI)** erzeugen das konsistenteste und löschungsresistenteste Verhalten ([Simply Psychology](https://www.simplypsychology.org/schedules-of-reinforcement.html), [Ferster & Skinner, 1957](https://en.wikipedia.org/wiki/Schedules_of_Reinforcement)). In der klinischen Verhaltenstherapie gelten diese als besonders wirksam ([Mastermind Behavior](https://www.mastermindbehavior.com/post/the-importance-of-reinforcement-schedules-in-behavior-therapy-programs)).
 
-Bei einem VI-Plan erfolgt die Verstärkung nach variablen, unvorhersehbaren Zeitabständen — exakt das Prinzip, das Awareness Reminder implementiert. In der klinischen Verhaltenstherapie gelten VI-Pläne als besonders effektiv, weil sie eine gleichmäßige, anhaltende Reaktionsrate fördern ([Mastermind Behavior](https://www.mastermindbehavior.com/post/the-importance-of-reinforcement-schedules-in-behavior-therapy-programs)).
+### Zufällige intermittierende Belohnung und Dopamin
 
-Übertragen auf Achtsamkeit bedeutet das: Du bleibst innerlich aufmerksam und bereit, weil der nächste bewusste Moment jederzeit eintreten kann — aber nie vorhersehbar ist.
+**Zufällige intermittierende Belohnung erzeugt das stärkste Dopamin-Muster** für nachhaltiges Lernen ([Huberman Lab](https://www.youtube.com/watch?v=f02msdoCBSw)). Die Atempause wirkt als positive Unterbrechung — ein Überraschungsmoment, der das Dopaminsystem aktiviert.
 
-### Random Intermittent Reward und Dopamin
+### Mikropausen: Die Forschung
 
-Der Neurowissenschaftler Andrew Huberman beschreibt in seinem Neuroplastizitäts-Protokoll, dass **zufällige intermittierende Belohnung das stärkste Dopamin-Muster** für nachhaltiges Lernen und Verhaltensänderung darstellt ([Huberman Lab](https://www.youtube.com/watch?v=f02msdoCBSw)). Das dopaminerge System reagiert am stärksten auf Belohnungen, deren Zeitpunkt unvorhersehbar ist.
+- **Meta-Analyse (N=2.335)**: Mikropausen unter 10 Minuten steigern Vitalität (d=0,36) und reduzieren Erschöpfung (d=0,35) — **ohne Produktivitätsverlust** ([Albulescu et al., PLoS ONE, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/))
+- **BAuA**: Häufige kurze Pausen reduzieren muskuloskelettale und psychosomatische Beschwerden ([BAuA](https://www.baua.de/DE/Angebote/Publikationen/Berichte/F2353-3b.pdf))
+- **20-20-20-Regel**: Alle 20 Min für 20 Sek auf 6m+ Entfernung schauen reduziert digitale Augenbelastung signifikant ([PubMed](https://pubmed.ncbi.nlm.nih.gov/35963776/))
 
-Die Atempause wirkt als positive Unterbrechung — ein kurzer Moment der Stille und Besinnung. Durch die zufällige Terminierung wird jede einzelne Atempause zu einem kleinen Überraschungsmoment, der das Dopaminsystem aktiviert und die Bereitschaft zur bewussten Wahrnehmung langfristig stärkt.
+### Augen schließen: Was in Sekunden passiert
 
-### Micro-Breaks: Was die Forschung zeigt
+- **Alpha-Wellen steigen** sofort bei geschlossenen Augen in allen Hirnregionen — Marker für entspannte Wachsamkeit ([Barry et al., Clinical Neurophysiology, 2007](https://pubmed.ncbi.nlm.nih.gov/17911042/))
+- **Gedächtniskonsolidierung** verbessert sich bei 10 Min Ruhe mit geschlossenen Augen — Effekt hält 7 Tage ([Dewar et al., Psychological Science, 2012](https://journals.sagepub.com/doi/abs/10.1177/0956797612441220))
+- **Motorische Fähigkeiten** verbessern sich durch Ruhe mit geschlossenen Augen nach dem Lernen ([Humiston & Wamsley, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6281812/))
 
-Eine umfassende Meta-Analyse im Journal *PLoS ONE* (2022) bestätigt: Micro-Breaks sind signifikant wirksam für die Erhaltung von Vitalität und die Reduktion von Ermüdung. Je länger die Einzelpause, desto stärker der Effekt auf die kognitive Leistungsfähigkeit ([PLoS ONE](https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/)).
+### Atmung und parasympathisches Nervensystem
 
-Die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin (BAuA) bestätigt für den deutschen Kontext: Ein Kurzpausenregime — häufige Pausen unter 15 Minuten — beugt nachweislich Muskel-Skelett-Beschwerden und psychosomatischen Beschwerden vor, **ohne die Produktivität zu senken** ([BAuA](https://www.baua.de/DE/Angebote/Publikationen/Berichte/F2353-3b.pdf)). Die verbreitete Angst, Pausen kosteten Arbeitszeit, ist wissenschaftlich widerlegt.
+- **223 Studien**: Langsames Atmen erhöht die vagal vermittelte HRV — direkter Beleg für parasympathische Aktivierung ([Zaccaro et al., 2022](https://pubmed.ncbi.nlm.nih.gov/35623448/))
+- **Vagusnerv-Stimulation**: Tiefes Atmen stimuliert den Vagusnerv phasisch und tonisch ([Gerritsen & Band, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6189422/))
+- **Zyklisches Seufzen** schlägt Meditation bei Stimmungsverbesserung über 1 Monat ([Balban et al., Cell Reports Medicine, 2023](https://pubmed.ncbi.nlm.nih.gov/36630953/))
+- **Büroumgebung**: 5 Min Resonanzatmen verbesserte HRV-Erholung vs. passive Ruhe ([Canazei et al., Scientific Reports, 2025](https://www.nature.com/articles/s41598-025-24813-y))
 
-Speziell für die Augengesundheit hat sich die 20-20-20-Regel als wirksam erwiesen: Alle 20 Minuten für 20 Sekunden auf einen Punkt in mindestens 6 Meter Entfernung schauen. Eine Studie zeigt, dass diese einfache Maßnahme Digital Eye Strain und Trockene-Augen-Symptome bei Bildschirmarbeitern signifikant reduziert ([PubMed](https://pubmed.ncbi.nlm.nih.gov/35963776/)).
+### Kurze Achtsamkeit wirkt
+
+- Kurze MBIs zeigen Wirkung auf Stress, Affekt und Physiologie ([Strohmaier et al., Mindfulness, 2020](https://link.springer.com/article/10.1007/s12671-019-01163-1))
+- Häufigkeit und Regelmäßigkeit zählen mehr als Sitzungslänge ([Goldberg et al., 2022](https://www.mindful.org/5-minutes-of-mindfulness-brings-real-benefits-according-to-science/))
+- Digitale MBIs verbessern Schlaf (g=0,38) und psychische Gesundheit (g=0,33) in 18 RCTs ([Lee & Park, npj Digital Medicine, 2025](https://www.nature.com/articles/s41746-025-02120-0))
+- **45 RCTs** (N>6.000): Achtsamkeits-Apps wirken bei Depression (g=0,24) und Angst (g=0,28) ([Linardon et al., 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10872959/))
 
 ### Zusammenspiel der Prinzipien
 
 | Prinzip | Wirkung | Quelle |
 |---------|---------|--------|
-| Variable Intervalle (VI) | Konstante Aufmerksamkeit, keine Gewöhnung | [Simply Psychology](https://www.simplypsychology.org/schedules-of-reinforcement.html) |
-| Stimulus-Variabilität | Verhindert Habituation | [Psychology Today](https://www.psychologytoday.com/us/blog/consciousness-and-the-brain/202509/turning-off-a-thought-habituation-of-high-level-cognitions) |
-| Random Intermittent Reward | Stärkt dopaminerge Motivation | [Huberman Lab](https://www.youtube.com/watch?v=f02msdoCBSw) |
-| Micro-Breaks | Erhalten Vitalität, reduzieren Ermüdung | [PLoS ONE](https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/) |
-| Vipassana-Gegenwärtigkeit | Urteilsfreie Wahrnehmung des Moments | [Vipassana Dhura](https://www.vipassanadhura.com/whatis.htm) |
+| Variable Intervalle (VI) | Anhaltende Aufmerksamkeit, keine Gewöhnung | Ferster & Skinner |
+| Reizvariabilität | Verhindert Habituation | Psychology Today |
+| Zufällige intermittierende Belohnung | Dopaminerge Motivation | Huberman Lab |
+| Mikropausen | Vitalität, weniger Erschöpfung | PLoS ONE (2022) |
+| Augen schließen | Alpha-Wellen, Gedächtniskonsolidierung | Barry et al.; Dewar et al. |
+| Bewusstes Atmen | Parasympathische Aktivierung | Zaccaro et al. (223 Studien) |
+| Kurze Achtsamkeit | Stimmungs- und Stresseffekte | Strohmaier et al. |
+| Vipassana-Präsenz | Urteilsfreie Wahrnehmung | Vipassana Dhura |
 
-Awareness Reminder vereint alle fünf Prinzipien in einem einzigen, eleganten Mechanismus.
+Atempause kombiniert diese acht Prinzipien in einem einzigen einfachen Mechanismus.
 
 ---
 
-## Die philosophischen Wurzeln
+## Warum sich Atempause von 1.000 anderen Apps unterscheidet
 
-Awareness Reminder ist inspiriert von den großen Achtsamkeits- und Weisheitstraditionen — ohne sich einer einzelnen exklusiv zuzuordnen.
+### Das Problem mit Meditations-Apps
+
+- **90 % der Nutzer** hören in der ersten Woche auf. Am Tag 30: nur **3,3 %** Bindung ([Springer, 2023](https://link.springer.com/article/10.1007/s12671-023-02125-4))
+- Am Tag 350 haben **58 %** der zahlenden Abonnenten aufgegeben ([PMC, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10158687/))
+- **Streaks und Gamification** erzeugen Abhängigkeit vom Belohnungssystem, nicht von der Gewohnheit ([Wiley, 2025](https://myscp.onlinelibrary.wiley.com/doi/10.1002/arcp.70004))
+- Apps fördern „gewohnheitsmäßige App-Nutzung statt echten psychologischen Fortschritt" ([PMC, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12003299/))
+
+### Der fundamentale Unterschied
+
+| Andere Apps | Atempause |
+|---|---|
+| Du musst die App öffnen | Sie kommt zu dir |
+| Feste Timer | Zufällige Intervalle |
+| Geführte Audios, Kurse | Nur Stille |
+| Streaks, Gamification | Keinerlei Gamification |
+| Handy-Benachrichtigung | Vollbild-Overlay auf dem Arbeitsbildschirm |
+| Abo (70–100 €/Jahr) | Kostenlos. Für immer. |
+| Sammelt Nutzerdaten | Keine Datensammlung. Open Source. |
+| Ziel: Engagement maximieren | Ziel: Du brauchst sie nicht mehr |
+| Nur Handy | Mac + Windows + iPhone + iPad + Apple Watch |
+
+---
+
+## Philosophische Wurzeln
 
 ### Vipassana
 
-*Vipassana* (Pali: „klares Sehen") ist eine der ältesten Meditationstechniken des Buddhismus. Ihr Kern: die direkte, urteilsfreie Wahrnehmung des gegenwärtigen Moments. Im Vipassana geht es nicht um Entspannung oder Visualisierung, sondern um das nackte Beobachten dessen, was gerade ist — der Atem, eine Empfindung, ein Gedanke ([Vipassana Dhura](https://www.vipassanadhura.com/whatis.htm)).
-
-Eine Atempause, die unerwartet kommt, versetzt den Geist in genau diesen Zustand: Es gibt keine Vorbereitung, kein gedankliches Einordnen — nur das unmittelbare Erleben des Hier und Jetzt.
+*Vipassana* (Pali: „klares Sehen") — direkte, urteilsfreie Wahrnehmung des gegenwärtigen Moments. Eine 2025er Übersicht bestätigte signifikante Verbesserungen bei Stressreduktion, Angst und Depression ([Cureus, 2025](https://www.cureus.com/articles/413106-the-impact-of-vipassana-meditation-on-health-and-well-being-a-systematic-review-of-current-evidence)).
 
 ### Zen
 
-Die Zen-Tradition betont *shikantaza* — „einfach nur sitzen". Kein Ziel, kein Konzept, kein Streben. Die Atempause von Awareness Reminder folgt diesem Prinzip: Es gibt nichts zu tun. Nichts zu erreichen. Nur einen Moment des Seins.
+*Shikantaza* — „einfach sitzen." Kein Ziel. Kein Streben. Die Atempause folgt diesem Prinzip.
 
 ### Satipatthana Sutta
 
-Das *Satipatthana Sutta* — die „Lehrrede von den Grundlagen der Achtsamkeit" — beschreibt vier Felder der Achtsamkeit: Körper, Empfindungen, Geist und Geistesobjekte. Awareness Reminder beginnt beim ersten und grundlegendsten: dem Körper. Spüre den Atem. Nimm deine Haltung wahr. Das ist der Anfang.
+Vier Grundlagen der Achtsamkeit: Körper, Gefühle, Geist, Geistesobjekte. Atempause beginnt beim Grundlegendsten: dem Körper. Bemerke den Atem. Das ist der Anfang.
 
 ### Kein Dogma
 
-Awareness Reminder ist kein religiöses Werkzeug. Die App nimmt die universellen Einsichten dieser Traditionen — Gegenwärtigkeit, bewusstes Atmen, Nicht-Anhaften — und übersetzt sie in einen einfachen, alltäglichen Impuls. Du musst nicht meditieren können. Du musst nur atmen.
+Atempause ist kein religiöses Werkzeug. Du brauchst keine Meditationsausbildung. Du musst nur atmen.
 
 ---
 
-## Was die App konkret kann
+## Eine kritische Frage: Braucht die Welt noch eine Achtsamkeits-App?
+
+Wahrscheinlich nicht noch eine. Aber vielleicht eine **grundlegend andere**.
+
+Der Erfolg der App misst sich an ihrer eigenen Überflüssigkeit. Wenn die zufällige Pause dich nicht mehr überrascht, weil du bereits präsent bist — dann hat sie ihre Aufgabe erfüllt.
+
+In einer Ära, in der KI die Arbeit intensiviert und Burnout epidemisch ist — hat ein einfaches Werkzeug, das sagt „stopp, schließ die Augen, atme" genau deshalb Wert, weil es so einfach ist.
+
+Niemand braucht noch eine App. Aber jeder muss atmen.
+
+---
+
+## Was die App tut
 
 ### Kernfunktion: Die Atempause
 
-In zufälligen Abständen (einstellbar, z.B. 15–45 Minuten) blendet die App eine **Atempause** ein:
-
 1. Der Bildschirm faded sanft zu Schwarz (2 Sekunden)
 2. Ein höherer Gong erklingt — Beginn
-3. Stille. Auf dem Bildschirm: Schwarz, oder ein sanftes Bild, oder ein kurzes Wort wie „Atme."
+3. Stille. Schwarz, ein Bild, oder ein Wort wie *Atme.* oder *Entdecke Langsamkeit.*
 4. Ein tieferer Gong erklingt — Ende
-5. Der Bildschirm kehrt zurück (2 Sekunden Fade)
+5. Der Bildschirm kehrt zurück
 
-Die Dauer ist einstellbar (3–120 Sekunden, ebenfalls zufällig innerhalb deiner Grenzen).
+### Achtsamkeitsprüfung — „Warst du da?"
 
-### Einstellungen
+Nach jeder Pause: Schieberegler (0–100) zur Selbsteinschätzung. Candlestick-Diagramm über 14 Tage. Smart Guru (iOS) passt die Dauer adaptiv an.
+
+### Dauer-Trend-Diagramm
+
+Neues Diagramm zeigt den **gleitenden Durchschnitt über die letzten 20 Sitzungen** — sowohl vollständige als auch vorzeitig beendete.
+
+### Übungskarten und Mikro-Aufgaben
+
+7 Karten mit 58 Mikro-Aufgaben, täglich rotierend nach jeder Atempause.
+
+### Einrichtungshilfe
+
+Nach dem 3. abgeschlossenen Atemzug erscheint eine Optimierungsanleitung mit 7 Bereichen. Vollständig zweisprachig (EN/DE).
+
+---
+
+## Einstellungen
 
 | Einstellung | Beschreibung | Standard |
-|-------------|--------------|----------|
-| Aktive Stunden | Zeitfenster, in dem Atempausen kommen | 06:00–20:00 |
-| Intervall (Min/Max) | Zeitrahmen zwischen Atempausen | 15–30 Minuten |
-| Dauer (Min/Max) | Länge einer Atempause | 20 Sekunden |
-| Darstellung | Schwarz / Text („Atme.") / Bild / Video | Text |
-| Gong (Start/Ende) | Akustisches Signal | An |
+|------------|-------------|---------|
+| Aktive Stunden | Zeitfenster für Atempausen | 06:00–22:00 |
+| Intervall (min/max) | Zeit zwischen Pausen | 15–30 Min |
+| Dauer (min/max) | Länge der Pause | 20–40 Sek |
+| Visueller Modus | Schwarz / Text / Bild / Video | Text |
+| Gong | Klangsignale | An |
 | Handschellen-Modus | Vorzeitiges Beenden verhindern | Aus |
-| Smart-Skip | Überspringen bei Kamera-/Mikrofonnutzung | An |
-| Apple Health | Atempausen als Mindful Minutes protokollieren | Aus |
-
-### Smart-Skip
-
-Awareness Reminder erkennt automatisch, wenn deine Kamera oder dein Mikrofon aktiv sind — zum Beispiel während eines Videocalls. In diesem Fall wird die Atempause übersprungen. Kein Erschrecken mitten im Meeting.
-
-### Fortschritt
-
-- **Donut-Diagramm**: Wie viele Atempausen du heute genommen hast
-- **14-Tage-Balkendiagramme**: Dein Verlauf der letzten zwei Wochen sowie Dein Selbst-Tracking durch Reflektionen
-- **Lifetime-Statistik**: Gesamtanzahl seit Installation
-
-
-### Ästhetik
-
-Jedes Detail ist bewusst gewählt: Das ☯-Symbol in der Menüleiste. Die sanften 2-Sekunden-Fades. Die Gong-Klänge — höher zu Beginn, tiefer am Ende, hörbar selbst mit geschlossenen Augen. Die Schlichtheit des schwarzen Bildschirms. Alles ist auf Ruhe, Klarheit und Respekt vor dem Moment ausgerichtet — stimmig mit den Weisheitslehren, die diese App inspiriert haben.
+| Startklick-Bestätigung | „Bereit zum Atmen?" | An |
+| Smart Skip | Während Kamera-/Mikrofon-Nutzung überspringen | An |
+| Anrufe überspringen (iOS) | Während Telefon-/Videoanrufen | An |
+| Apple Health (iOS/watchOS) | Achtsame Minuten | Aus |
 
 ---
 
-## Plattformen im Detail
+## Plattformübergreifende Synchronisation
 
-Awareness Reminder funktioniert auf jeder Plattform — das Erlebnis unterscheidet sich jedoch, weil jede Plattform andere Möglichkeiten bietet.
-
-### 🖥 Mac — Das volle Erlebnis
-
-Die Mac-Version bietet das umfassendste Erlebnis. macOS erlaubt es, den Bildschirm vollständig zu übernehmen — sanft, ästhetisch und ohne Einschränkungen.
-
-**Was passiert:**
-- Der gesamte Bildschirm faded zu Schwarz (über alle Monitore hinweg — **Multi-Monitor-Unterstützung**)
-- Ein sanftes Bild, ein Video oder einfach das Wort „Atme." erscheint
-- Ein sanfter Gong erklingt, Tastatureingaben werden blockiert
-- Nach der Atempause: Fade zurück zum Desktop mit einer Inspiration
-
-**Besondere Stärken:**
-- Volle Bildschirmübernahme auf Betriebssystem-Ebene
-- Multi-Monitor: Alle Bildschirme werden gleichzeitig dunkel
-- Läuft unauffällig in der Menüleiste (☯-Symbol)
-- Start bei Login möglich
-- Handschellen-Modus: Kein vorzeitiges Beenden
-- Snooze: 10 Minuten bis 2 Stunden oder unbegrenzt
-- Smart-Skip bei aktiver Kamera/Mikrofon
-
-**Für wen besonders geeignet:**
-Für alle, die stundenlang am Bildschirm arbeiten — Entwickler, Designer, Autoren, Wissensarbeiter, Sachbearbeiter, Vertriebler uvm. Die Atempause durchbricht den Tunnelmodus genau dort, wo er entsteht: am Arbeitsplatzrechner. Hier entfaltet die App ihre stärkste Wirkung.
+- **Desktop ↔ Supabase ↔ iOS**: Alle Plattformen laden Events hoch und ziehen sie ab
+- **watchOS → iOS → Supabase**: Watch leitet per WatchConnectivity weiter
+- **Vorab-Prüfung**: Desktop fragt vor jeder Pause bei Supabase nach — verhindert Doppel-Trigger
+- **Sync-Schlüssel**: 4-Wörter + Zahl-Passphrase, SHA-256 gehasht, anonym
+- **Offline-Resilienz**: Warteschlange für ausstehende Uploads
+- **Deduplizierung**: 4 Schichten verhindern Doppelzählung
 
 ---
 
-### 🪟 Windows — Kommt bald
+## Fortschritt
 
-Die Windows-Version ist in aktiver Entwicklung und wird dasselbe volle Erlebnis bieten wie die Mac-Version:
-
-- Vollbild-Atempause über alle Monitore
-- System-Tray-App (kein Taskbar-Fenster)
-- Smart-Skip bei aktiver Kamera/Mikrofon
-- Alle visuellen Modi (Schwarz, Text, Bild, Video)
-- Gong-Sounds, Fade-Effekte, Handschellen-Modus (d.h. man kann die Atempause nicht unterbrechen)
-
-Windows bietet dieselbe Freiheit wie macOS, den Bildschirm vollständig zu übernehmen — das ermöglicht die wundervolle, ästhetische Atempause, die spontan und zufällig eingeblendet wird.
+- **Donut-Diagramm** — Atempausen heute + Lifetime
+- **Candlestick-Achtsamkeitsdiagramm** — 14-Tage Min/Max mit Median-Trend
+- **Dauer-Trend** — Sitzungsdauern mit 20-Sitzungen gleitendem Durchschnitt
+- **14-Tage-Aktivitätsbalken** — Ausgelöst und abgeschlossen
+- **Plattformübergreifende Statistiken** — Events aller Geräte in einer Ansicht
 
 ---
 
-### 📱 iPhone & iPad — Achtsamkeit unterwegs
+## Plattformen
 
-Auf iPhone und iPad unterliegt Awareness Reminder gewissen Einschränkungen, die Apple für iOS-Apps vorgibt: Eine App kann den Bildschirm nicht eigenständig schwarz schalten oder im Hintergrund eine visuelle Unterbrechung auslösen. Deshalb arbeitet die mobile Version mit **Notifications und Widgets**. Das klappt aber auch ganz prima.
+### Mac — Vollerlebnis
 
-**So funktioniert es:**
+Vollbild-Fade über alle Monitore, Menüleisten-App (☯), Startklick-Bestätigung, Übungskarten, Achtsamkeitsprüfung, Handschellen-Modus, Smart-Skip, plattformübergreifende Synchronisation.
 
-1. Awareness Reminder plant im Hintergrund **Benachrichtigungen** zu zufälligen Zeitpunkten innerhalb deines aktiven Zeitfensters
-2. Wenn eine Benachrichtigung erscheint, tippst du darauf
-3. Die App öffnet sich im Vollbild-Modus — dein Bildschirm wird dunkel, der Gong erklingt, die Atempause beginnt
+### Windows — Volle Feature-Parität
 
-**Der Unterschied zu Mac/Windows:**
-Die Atempause erfordert eine bewusste Interaktion — du tippst auf die Notification. Das ist ein zusätzlicher Schritt, aber auch ein bewusster: Du entscheidest dich aktiv für den Moment.
+Vollbild-Atempause, System-Tray-App, alle visuellen Modi, Startklick-Bestätigung, Übungskarten, Achtsamkeitsprüfung, Dunkel-Modus-Unterstützung, plattformübergreifende Synchronisation.
 
-**Zusätzliche Features auf iOS:**
-- **Apple Health Integration**: Jede Atempause wird als Mindful Minutes protokolliert (optional)
-- **Haptisches Feedback**: Vibration zu Beginn und am Ende (funktioniert auch im Stumm-Modus)
-- **End-Flash**: Optionaler kurzer weißer Blitz am Ende — sichtbar durch die geschlossenen Augenlider
-- **Gong im Stumm-Modus**: Der Gong spielt auch bei stummgeschaltetem Gerät
+### iPhone & iPad
 
----
+Benachrichtigungen → Vollbild-Atempause. Apple Health, Smart Guru, Anruferkennung, Startbildschirm-Widgets, Einrichtungshilfe, plattformübergreifende Synchronisation.
 
-### ⌚ Apple Watch — Am Handgelenk
+### Apple Watch
 
-Die Apple Watch Version funktioniert **standalone** — auch ohne iPhone in der Nähe.
+Eigenständig, Haptik, Synthesierter Start-Klang, Komplikationen, Health-Integration, Zwei-Wege-Sync.
 
-**So funktioniert es:**
-
-1. Die Watch plant zufällige Benachrichtigungen (synchronisiert mit dem iPhone, oder eigenständig)
-2. Ein sanftes Tippen am Handgelenk (Taptic Engine) signalisiert die Atempause
-3. Du tippst auf die Notification — der Watch-Bildschirm wird dunkel
-4. Nach der Atempause: Ein kurzes „Namaste" als Bestätigung
-
-**Watch-spezifische Features:**
-- **Taptic Feedback**: Haptisches Signal zu Beginn und am Ende
-- **Namaste-Bestätigung**: Kurzer visueller Gruß nach jeder Atempause
-- **Complications**: Zifferblatt-Komplikationen zeigen das ☯-Symbol mit Status-Farbe, die Zeit bis zur nächsten Atempause, oder einen Inline-Status
-- **Apple Health**: Mindful Minutes werden automatisch protokolliert
-- **Sync mit iPhone**: Einstellungen und Fortschritt werden bidirektional synchronisiert
-- **Standalone-Modus**: Funktioniert vollständig ohne iPhone
-
-**Besonders wirkungsvoll in Kombination:**
-Wenn du Mac und Apple Watch gleichzeitig nutzt, ergänzen sich beide: Am Mac die volle visuelle Atempause mit Fade-to-Black — am Handgelenk das sanfte haptische Signal, das dich auch erreicht, wenn du nicht am Bildschirm sitzt.
+| Plattform | Status | Pausentyp |
+|----------|--------|-----------|
+| Mac | Verfügbar | Vollbild-Fade |
+| Windows | Verfügbar | Vollbild-Fade |
+| iPhone/iPad | Verfügbar | Benachrichtigung → Vollbild |
+| Apple Watch | Verfügbar | Benachrichtigung → Watch-Blackout |
 
 ---
 
-### Plattform-Übersicht
+## Was Atempause nicht ist
 
-| Plattform | Status | Atempause | Besonderheit |
-|-----------|--------|-----------|--------------|
-| **Mac** | ✅ Verfügbar | Vollbild, Fade-to-Black, Multi-Monitor | Stärkstes Erlebnis, ideal für Bildschirmarbeiter |
-| **Windows** | 🔜 Kommt bald | Vollbild, Multi-Monitor | Größte Nutzerbasis |
-| **iPhone/iPad** | ✅ Verfügbar | Via Notification → Vollbild | Apple Health, Haptics, End-Flash |
-| **Apple Watch** | ✅ Verfügbar | Via Notification → Watch-Blackout | Standalone, Taptic, Namaste, Complications |
+- Kein Meditationskurs
+- Kein Produktivitäts-Timer
+- Kein Wellness-Abo-Dienst
+- Keine Therapie
+- Kein fester Timer
+- Kein Streak-Zähler
 
----
-
-## Wie du Awareness Reminder einrichtest
-
-### Auf dem Mac
-
-1. Lade die App aus dem [App Store](https://apps.apple.com/de/app/awareness-reminder/id6759622605) oder baue sie selbst aus dem [Quellcode](https://github.com/joergs-git/awareness)
-2. Die App erscheint als ☯-Symbol in der Menüleiste
-
-Du musst gar nichts einstellen, aber wenn Du justieren willst, dann:
-3. Klicke auf ☯ → Einstellungen
-4. Stelle dein Intervall ein (z.B. 15–45 Min) und die Dauer (z.B. 10–30 Sek)
-5. Wähle deine Darstellung: Schwarz, Text, Bild oder Video
-6. Fertig. Die erste Atempause kommt, wenn du sie nicht erwartest.
-
-### Auf dem iPhone
-
-1. Lade die App aus dem [App Store](https://apps.apple.com/de/app/awareness-reminder/id6759622605)
-2. **Erlaube Benachrichtigungen** — das ist entscheidend, denn die App erinnert dich über Notifications
-Mehr musst Du nicht tun. Idealerweise richtest Du noch ein Homescreen-Widget und auch ein Lockscreen-Widget ein.
-Dann hast Du alles IMMER im Blick. Ich rate Dir dazu.
-
-Falls Du weitere Einstellungen vornehmen möchtest:
-3. Stelle dein Zeitfenster und Zufalls Intervall ein
-4. Optional: Aktiviere Apple Health Integration für Mindful Minutes
-5. Wenn eine Notification erscheint → tippe darauf → die Atempause beginnt
-
-### Auf der Apple Watch
-
-1. Die Watch App installiert sich automatisch mit der iPhone App (oder lade sie direkt auf der Watch)
-2. Einstellungen werden vom iPhone synchronisiert
-3. Optional: Richte eine ☯-Komplikation auf deinem Zifferblatt ein, um den Status zu sehen
-4. Ein sanftes Tippen am Handgelenk → Notification antippen → Atempause
-5. Im Standalone-Modus (ohne iPhone): Die Watch plant eigenständig zufällige Zeitpunkte
-
-### Tipp: Notifications nicht ignorieren
-
-Auf iPhone und Apple Watch ist die Notification der Schlüssel. Wenn du sie siehst — tippe. Nicht „gleich". Nicht „nachher". Jetzt. Das ist der Moment. Genau dafür ist die Zufälligkeit da: Du kannst dich nicht vorbereiten, und du sollst es nicht. Der Moment ist jetzt.
+Es tut genau eine Sache: Dich in zufälligen Momenten daran erinnern, dass du lebst.
 
 ---
 
-## Was Awareness Reminder nicht ist
+## Warum kostenlos und Open Source
 
-Klarheit darüber, was diese App **nicht** verspricht, ist ebenso wichtig wie das, was sie tut:
+Sammelt keine Daten. Zeigt keine Werbung. Hat kein Abo. Ist vollständig Open Source.
 
-- **Keine Meditations-App.** Kein geführtes Programm, keine Kurse, keine Meditationslehrer.
-- **Keine Produktivitäts-App.** Kein Pomodoro, kein Task-Management, keine Fokus-Statistiken.
-- **Keine Wellness-Plattform.** Keine Schlafgeschichten, keine Naturklänge, kein Premium-Abo.
-- **Keine Therapie.** Awareness Reminder ersetzt keine professionelle psychologische Betreuung.
-- **Kein fester Timer.** Niemals. Das ist der ganze Punkt.
-
-Awareness Reminder ist ein einfaches Werkzeug, das eine einzige Sache tut: Dich in zufälligen Momenten daran erinnern, dass du existierst.
-
----
-
-## Warum kostenlos? Warum Open Source?
-
-Awareness Reminder ist ein persönliches Projekt. Es entstand aus der eigenen Praxis, aus der Erfahrung, dass existierende Tools nicht funktionieren — nicht weil sie schlecht sind, sondern weil feste Timer ein Designfehler sind.
-
-Die App sammelt keine Daten. Sie zeigt keine Werbung. Sie hat kein Abo-Modell. Es gibt keinen Investor, der ROI erwartet, und keinen Produktmanager, der Engagement-Metriken optimiert.
-
-Der Quellcode ist vollständig einsehbar: [github.com/joergs-git/awareness](https://github.com/joergs-git/awareness)
-
-Wenn du die App nützlich findest, nutze sie. Wenn du sie nicht mehr brauchst — noch besser. Das ist das Ziel.
+Quellcode: https://github.com/joergs-git/awareness
 
 ---
 
 ## FAQ
 
-**Stört die Atempause nicht bei der Arbeit?**
-Smart-Skip erkennt aktive Kamera und Mikrofon und überspringt die Atempause automatisch. Außerdem ist jede Atempause nur wenige Sekunden lang — kurz genug, um nicht zu stören, lang genug, um einen Unterschied zu machen.
+**Unterbricht es die Arbeit?**
+Smart-Skip überspringt bei Kamera-/Mikrofon-Nutzung. Anruferkennung (iOS) bei Telefon-/Videoanrufen.
 
-**Kann ich die Atempause überspringen?**
-Ja, mit ESC oder Cmd+Q (Mac). Es sei denn, du aktivierst den Handschellen-Modus — dann musst du warten. Das ist eine bewusste Entscheidung, die du in den Einstellungen triffst.
+**Kann ich eine Pause überspringen?**
+Ja. Startklick-Bestätigung ermöglicht Ablehnung. Sonst: ESC (außer Handschellen-Modus).
 
-**Warum nicht einfach eine Timer-App nutzen?**
-Weil dein Gehirn feste Muster innerhalb weniger Tage ignoriert. Variable Intervalle sind verhaltenspsychologisch nachweislich wirksamer. Das ist kein Marketing-Claim — es ist eine der bestuntersuchten Erkenntnisse der Lernpsychologie.
+**Warum zufällig?**
+Variable Intervalle verhindern Habituation. Das robusteste Ergebnis der Verhaltenspsychologie.
 
-**Funktioniert die App auf der Apple Watch ohne iPhone?**
-Ja, vollständig. Die Watch kann eigenständig zufällige Atempausen planen und ausführen.
+**Sind 20–40 Sekunden nützlich?**
+Ja. Alpha-Wellen steigen sofort bei Augenschluss. Langsames Atmen aktiviert den Parasympathikus innerhalb von Sekunden.
 
-**Warum muss ich auf dem iPhone auf die Notification tippen?**
-Apple erlaubt iOS-Apps nicht, den Bildschirm eigenständig zu übernehmen oder im Hintergrund visuelle Inhalte anzuzeigen. Die Notification ist der Brückenmechanismus — dein bewusstes Tippen startet die Atempause.
-
-**Wird die App meine Apple Watch-Akkulaufzeit verkürzen?**
-Der Verbrauch ist minimal. Die App nutzt Apples Mindfulness-Erweiterung (`WKExtendedRuntimeSession`) und plant Notifications effizient.
-
-**Gibt es eine Windows-Version?**
-Sie ist in aktiver Entwicklung. Windows bietet dieselbe Freiheit wie macOS, den Bildschirm vollständig zu übernehmen — das Erlebnis wird identisch sein.
+**Werde ich diese App immer brauchen?**
+Hoffentlich nicht. Das Ziel ist, die Gewohnheit zu verinnerlichen.
 
 ---
 
 ## Quellen
 
-1. Simply Psychology: *Schedules of Reinforcement* — [simplypsychology.org](https://www.simplypsychology.org/schedules-of-reinforcement.html)
-2. Mastermind Behavior: *Importance of Reinforcement Schedules in Behavior Therapy* — [mastermindbehavior.com](https://www.mastermindbehavior.com/post/the-importance-of-reinforcement-schedules-in-behavior-therapy-programs)
-3. Psychology Today: *Habituation of High-Level Cognitions* — [psychologytoday.com](https://www.psychologytoday.com/us/blog/consciousness-and-the-brain/202509/turning-off-a-thought-habituation-of-high-level-cognitions)
-4. Huberman Lab: *Random Intermittent Reward & Neuroplasticity* — [youtube.com](https://www.youtube.com/watch?v=f02msdoCBSw)
-5. Vipassana Dhura: *What is Vipassana?* — [vipassanadhura.com](https://www.vipassanadhura.com/whatis.htm)
-6. PLoS ONE (2022): *Meta-Analysis on Micro-Breaks* — [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/)
-7. BAuA: *Psychische Gesundheit in der Arbeitswelt – Pausen* — [baua.de](https://www.baua.de/DE/Angebote/Publikationen/Berichte/F2353-3b.pdf)
-8. PubMed (2023): *Effects of Breaks on Digital Eye Strain – 20-20-20 Rule* — [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35963776/)
-9. Personalwirtschaft: *BGM – Bildschirmpausen sind Pflicht* — [personalwirtschaft.de](https://www.personalwirtschaft.de/news/verguetung/bgm-bildschirmpausen-sind-pflicht-149265/)
+1–11: Neurowissenschaft und Physiologie (Barry, Dewar, Humiston, Zaccaro, Gerritsen, Balban, Canazei)
+12–14: Mikropausen (Albulescu, BAuA, 20-20-20)
+15–18: Digitale Achtsamkeit (Linardon, Lindsay, Lee & Park, Dou)
+19–20: Kurze Achtsamkeit (Strohmaier, Basso)
+21–27: Arbeitsplatzkrise (Gallup, WHO, Mind Share Partners, HBR, Deloitte, ActivTrak)
+28–32: Meditations-App-Scheitern (Springer, PMC, Wiley, SSRC)
+33–35: Philosophie (Vipassana Dhura, Cureus, Huberman Lab)
+
+Vollständige Quellenangaben mit Links: siehe [englische Wiki-Seite](Home-‐-Awareness-Reminder).
 
 ---
 
 ## Links
 
-- **App Store**: [apps.apple.com/de/app/awareness-reminder/id6759622605](https://apps.apple.com/de/app/awareness-reminder/id6759622605)
-- **Quellcode**: [github.com/joergs-git/awareness](https://github.com/joergs-git/awareness)
-- **Entwickler**: Joerg / [@joergsflow](https://github.com/joergs-git)
+**App Store (Mac)** — https://apps.apple.com/de/app/awareness-reminder/id6759622605
+
+**App Store (iOS)** — https://apps.apple.com/de/app/awareness-reminder/id6739611407
+
+**Quellcode** — https://github.com/joergs-git/awareness
+
+**Entwickler** — joergsflow — https://github.com/joergs-git
 
 ---
 
